@@ -13,7 +13,7 @@ source:
   sha256: 656c7a7f852bf13c311a5b1baaa8616dc5cdbbe38cef327184a6bdc6db58e6a6
 
 build:
-  number: 0
+  number: 1
   script: ${{ PYTHON }} -m pip install . -vv
   python:
     entry_points:
